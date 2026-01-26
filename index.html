@@ -1,50 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta https-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- FONT AWESOME -->
-    <link rel="stylesheet" href="/assets/fontawesome/css/fontawesome.css">
-    <link rel="stylesheet" href="assets/fontawesome/css/brands.css">
-    <link rel="stylesheet" href="assets/fontawesome/css/solid.css">
-    <!-- GOOGLE FONTS -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    <!-- CSS -->
-    <link rel="stylesheet" href="./style.css">
-    <!-- JS -->
-    <script defer src="./scripts/app.js"></script>
-    <script defer src="./scripts/nav.js"></script>
-    <title>Natalie Smyth Portfolio</title>
+  <meta charset="UTF-8">
+  <meta https-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="/assets/fontawesome/css/fontawesome.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/brands.css">
+  <link rel="stylesheet" href="assets/fontawesome/css/solid.css">
+  <!-- GOOGLE FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="./style.css">
+  <!-- JS -->
+  <script defer src="./scripts/app.js"></script>
+  <script defer src="./scripts/nav.js"></script>
+  <script defer src="./scripts/button.js"></script>
+  <title>Natalie Smyth Portfolio</title>
 </head>
   <body class="home bg-dark text-light fw-reg text-main">
     <a class="skip-to-content" href="#main">Skip to content</a>
     <header class="header primary-header">
       <div>
-        <a class="logo text-accent" href=#home>NS</a>
+        <a class="logo text-accent fs-600" href=#home>ns</a>
       </div>
       <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
         <span class="sr-only" role="navigation" aria-expanded="false">Menu</span>
       </button>
       <nav>
         <ul id="primary-navigation" data-visible="false" class="primary-navigation underline-indicators flex">
-            <li class="active"><a class="fw-reg text-light" href="#home"><span class="fw-bold text-accent">00 </span>Home</a></li>
-            <li><a class="fw-reg text-light" href="#about"><span class="fw-bold text-accent">01 </span>About</a></li>
-            <li><a class="fw-reg text-light" href="#projects"><span class="fw-bold text-accent">02 </span>Projects</a></li>
-            <li><a class="fw-reg text-light" href="#contact"><span class="fw-bold text-accent">03 </span>Contact</a></li>
+            <li class="active"><a class="fw-reg text-light" href="#home"><span class="fw-bold text-accent">00 </span>home</a></li>
+            <li><a class="fw-reg text-light" href="#about"><span class="fw-bold text-accent">01 </span>about</a></li>
+            <li><a class="fw-reg text-light" href="#projects"><span class="fw-bold text-accent">02 </span>projects</a></li>
+            <li><a class="fw-reg text-light" href="#contact"><span class="fw-bold text-accent">03 </span>contact</a></li>
         </ul>
     </nav>
     </header>
     <main>
       <section id="home" class="section">
         <h1 class="fs-900">Natalie Smyth</h1>
-        <p class="fs-400 text-light">I'm a full stack web-developer, software engineer, and dancer who is driven by empathy and a desire to leave things better than I found them. Welcome!</p>
+        <p class="fs-500 text-light letter-spacing-3">I'm a full stack web-developer, software engineer, and dancer who is driven by empathy and a desire to leave things better than I found them. Welcome!</p>
         <div class="flex">
-          <a class="button fs-reg text-accent letter-spacing-2" href="#projects">Projects</a>
+          <!-- <a class="button fs-reg text-accent letter-spacing-2 fs-400 uppercase text-accent" data-active="true" href="#projects">Projects</a> -->
+          
+          <a class="button text-accent letter-spacing-2 fs-400 uppercase text-accent" href="#projects">Projects</a>
           <!-- <a class="button fs-reg" href="#contact">Contact</a> -->
         </div>
+        <!-- <a class="btn-6" href="#projects">Projects</a> -->
         <div class="socials-fixed text-accent">
             <a href="#" style="color: #FDE04E"><i class="fa-brands fa-github"></i></a>
             <a href="#" style="color: #FDE04E"><i class="fa-brands fa-free-code-camp"></i></i></a>
@@ -55,23 +59,65 @@
       </section>
 
       <section id="about" class="section">
-        <h2 class="fs-800"><span class="text-accent">01</span> About Me</h2>
+        <h2 class="fs-700"><span class="text-accent">01</span> About Me</h2>
         <div class="row">
           <div class="col">
-            <p>Hi, I’m Natalie (she/her). I'm a people person who loves programming. When it comes to programming, bartending, or any other work,you won’t find me just going through the motions; life is too short. If I’m going to spend my time doing something, I want to do it right.
-            My empathetic nature drives my desire to leave things better than I found them, and makes it glaringly obvious that good work demands a good user experience.</p>
+            <p class="letter-spacing-3 fs-500">Hi, I’m Natalie (she/her). I'm a people person who loves programming. When it comes to programming, bartending, or any other work, you won’t find me just going through the motions; life is too short. If I’m going to spend my time doing something, I want to do it right.
+            </p>
           </div>
           <div class="col">
-            <p>After all, good content is good for nothing if people are unable or unwilling to consume it.
-            I have high energy levels, boundless enthusiasm, and I believe in human beings capacity for innovation and creativity. I'm excited to work with a team who cares about their work and wants to make great things happen.</p>
+            <p class="letter-spacing-3 line-length fs-500">My empathetic nature drives my desire to leave things better than I found them, and makes it glaringly obvious that good work demands a good user experience. After all, good content is good for nothing if people are unable or unwilling to consume it.
+            I have high energy levels, boundless enthusiasm, and I believe in human beings capacity for innovation and creativity. I'm excited to work with a team who cares about what they do and wants to make great things happen.</p>
           </div>
         </div>
+      </section>
 
-        </section>
+      <section id="projects" class="section">
+        <h2 class="fs-800"><span class="text-accent">02</span>Projects</h2>
+          
+        <div class="project-grid">
 
-        <section id="projects" class="section">
-          <h2 class="fs-800"><span class="text-accent">02</span>Projects</h2>
-          <div class="project-grid">
+          <div class="project-card">
+            <div class="flex align-center space-between">
+              <div>
+                <a href="#"><img src="./images/icon-folder.png" alt="filing folder with yellow border"></a>
+              </div>
+              <div class="flex">
+                <a href="https://github.com/nataliesmyth/FEM-space-tourism-website" ><img src="./images/icon-github.png" alt=""></i></a>
+                <a href="https://nataliesmyth.github.io/FEM-space-tourism-website/"><img src="./images/icon-external-link.png" alt="transparent external link icon with light gray border"></a>
+              </div>
+            </div>
+            <h3 class="text-light fs-700">Space Tourism</h3>
+            <div class="text-light">
+              <p>A responsive multi-page space travel website designed by <a href="https://www.frontendmentor.com">Frontend Mentor.</a></p>
+            </div>
+            <div class="flex">
+              <span class="fs-200 uppercase text-accent">HTML</span>
+              <span class="fs-200 uppercase text-accent">CSS</span>
+              <span class="fs-200 uppercase text-accent">JavaScript</span>
+            </div>  
+          </div>
+          <div class="project-card">
+                <div class="flex align-center space-between">
+                  <div>
+                    <a href="#"><img src="./images/icon-folder.png" alt="filing folder with yellow border"></a>
+                  </div>
+                <div class="flex">
+                  <a href="https://github.com/nataliesmyth/FEM-space-tourism-website" ><img src="./images/icon-github.png" alt=""></i></a>
+                  <a href="https://nataliesmyth.github.io/FEM-space-tourism-website/"><img src="./images/icon-external-link.png" alt="transparent external link icon with light gray border"></a>
+                </div>
+              </div>
+              <h3 class="text-light fs-700">Space Tourism</h3>
+              <div class="text-light">
+                <p>A responsive multi-page space travel website designed by <a href="https://www.frontendmentor.com">Frontend Mentor.</a></p>
+              </div>
+              <div class="flex">
+                <span class="fs-200 uppercase text-accent">HTML</span>
+                <span class="fs-200 uppercase text-accent">CSS</span>
+                <span class="fs-200 uppercase text-accent">JavaScript</span>
+              </div>      
+            </div>
+
             <div class="project-card">
               <div class="flex align-center space-between">
                 <div>
@@ -80,19 +126,39 @@
                 <div class="flex">
                   <a href="https://github.com/nataliesmyth/FEM-space-tourism-website" ><img src="./images/icon-github.png" alt=""></i></a>
                   <a href="https://nataliesmyth.github.io/FEM-space-tourism-website/"><img src="./images/icon-external-link.png" alt="transparent external link icon with light gray border"></a>
-                  </div>
               </div>
-                  <h3 class="text-light fs-700">Space Tourism</h3>
-                  <div class="text-light">
-                    <p>A responsive multi-page space travel website designed by <a href="https://www.frontendmentor.com">Frontend Mentor.</a></p>
-                  </div>
-                  <div class="flex">
-                    <span class="fs-200 uppercase text-accent">HTML</span>
-                    <span class="fs-200 uppercase text-accent">CSS</span>
-                    <span class="fs-200 uppercase text-accent">JavaScript</span>
-                  </div>
-                  
               </div>
+                <h3 class="text-light fs-700">Space Tourism</h3>
+                <div class="text-light">
+                  <p>A responsive multi-page space travel website designed by <a href="https://www.frontendmentor.com">Frontend Mentor.</a></p>
+                </div>
+                <div class="flex">
+                  <span class="fs-200 uppercase text-accent">HTML</span>
+                  <span class="fs-200 uppercase text-accent">CSS</span>
+                  <span class="fs-200 uppercase text-accent">JavaScript</span>
+                </div>
+              </div>
+              <div class="project-card">
+                <div class="flex align-center space-between">
+                <div>
+                <a href="#"><img src="./images/icon-folder.png" alt="filing folder with yellow border"></a>
+              </div>
+              <div class="flex">
+                <a href="https://github.com/nataliesmyth/FEM-space-tourism-website" ><img src="./images/icon-github.png" alt=""></i></a>
+                <a href="https://nataliesmyth.github.io/FEM-space-tourism-website/"><img src="./images/icon-external-link.png" alt="transparent external link icon with light gray border"></a>
+                </div>
+              </div>
+              <h3 class="text-light fs-700">Space Tourism</h3>
+              <div class="text-light">
+                <p>A responsive multi-page space travel website designed by <a href="https://www.frontendmentor.com">Frontend Mentor.</a></p>
+              </div>
+              <div class="flex">
+                <span class="fs-200 uppercase text-accent">HTML</span>
+                <span class="fs-200 uppercase text-accent">CSS</span>
+                <span class="fs-200 uppercase text-accent">JavaScript</span>
+              </div>      
+            </div>
+
             <div class="project-card">
               <div class="flex align-center space-between">
                 <div>
