@@ -1,10 +1,10 @@
 :root {
     /* colors  */
-    --clr-dark: 210 6% 13%;
-    --clr-light: 76 35% 94%;
-    --clr-accent: 50 98% 65%;
+    --clr-dark: 216 18% 16%;
+    --clr-light: 0 0% 93%;
+    --clr-accent: 183 100% 35%;
 
-    --clr-gray-dark: 210 6% 20%;
+    --clr-gray-dark: 217 10% 25%;
     --clr-link: 93 11% 84%;
     --clr-white: 0 0% 100%;
 
@@ -22,11 +22,11 @@
     --fs-200: 0.875rem;
 
     /* font families */
-    /* --ff-title: "Inter", sans-serif; */
-    --ff-title: "Open Sans", sans-serif;
+    --ff-title: "Poppins", sans-serif;
+    /* --ff-title: "Open Sans", sans-serif; */
     /* --ff-accent: "Oswald", sans-serif; */
     /* --ff-accent: "Google Sans Flex", sans-serif; */
-    --ff-accent: "Raleway", sans-serif;
+    --ff-accent: "Oswald", sans-serif;
 
     --fw-reg: 400;
     --fw-bold: 700;
@@ -175,7 +175,8 @@ html {
 
 .bg-dark { background-color: hsl( var(--clr-dark) ); }
 .bg-test { background-color: hsl( var(--clr-test));}
-.clr-test { color: hsl( var(--clr-test));}
+.clr-accent { color: hsl( var(--clr-accent)); }
+.clr-test { color: hsl( var(--clr-test)); }
 
 .text-main { font-family: var(--ff-title); }
 .text-accent { font-family: var(--ff-accent); }
@@ -302,7 +303,7 @@ p {
     }
 }
 
-@media (max-width: 500px) {
+@media (max-width: 760px) {
     .primary-navigation {
         position: fixed;
         z-index: 1000;
@@ -348,7 +349,7 @@ p {
     }
 
     .mobile-nav-toggle[aria-expanded='true'] {
-        background-image: url(./assets/close.svg)
+        background-image: url(./assets/close-blue.svg)
     }
 
     /* add black border when using keyboard tab to access mobile nav, but not on */
@@ -423,13 +424,13 @@ p {
     background-repeat: repeat;
     background-image: none;
     background-repeat: no-repeat;
-    background-image: url(./assets/menu.svg);
+    background-image: url(./assets/menu-blue.svg);
     background-position: center;
     width: 1.75rem;
     aspect-ratio: 1;
     border: 0;
 }
- @media (max-width: 500px) {
+ @media (max-width: 760px) {
 
     .primary-navigation {
         position: fixed;
@@ -465,7 +466,7 @@ p {
     border-bottom: .15rem solid hsl( var(--clr-accent) )
 }
 
-@media (min-width: 500px) {
+@media (min-width: 760px) {
     .primary-navigation {
         display: flex;
         padding-inline: 1rem;
@@ -475,9 +476,9 @@ p {
         display: none;
     }
 
-    .button {
+    /* .button {
         width: 100%;
-    }
+    } */
 }
 
 @media (min-width: 35em) and (max-width: 45em){
@@ -500,7 +501,7 @@ p {
 }
 
 .section > *:where(:not(:first-child)) {
-        margin-top: 5em;
+        margin-top: 1em;
 }
 
 .button {
@@ -508,6 +509,9 @@ p {
     text-align: center;
 }
 
+.project-section {
+    background-image: url(./images/doodles.png);
+}
 .project-card {
     background: hsl( var(--clr-white) /  .05);
     color: hsl( var(--clr-light) );
@@ -520,13 +524,14 @@ p {
     box-shadow: 0.625rem 0.3125rem 2.5rem hsl( var(--clr-dark) );
     max-width: 325px;
     max-height: 335px;
+    
 }
 
 .project-card > *:where(:not(:first-child)) {
         margin-top: 1em;
     }
 
-@media (min-width: 35em) {
+@media (min-width: 47.5em) {
 
     .button[data-active="true"],
         .button:hover {
