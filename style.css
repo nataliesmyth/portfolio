@@ -23,10 +23,14 @@
     --fs-200: 0.875rem;
 
     /* font families */
-    --ff-title: "Poppins", sans-serif;
+    /* --ff-title: "Poppins", sans-serif; */
+    /* --ff-accent: "Oswald", sans-serif; */
+    
+    --ff-title: "Quicksand", sans-serif;
+    --ff-accent: "Inter", sans-serif;
+    
     /* --ff-title: "Open Sans", sans-serif; */
     /* --ff-accent: "Google Sans Flex", sans-serif; */
-    --ff-accent: "Oswald", sans-serif;
 
     --fw-reg: 400;
     --fw-bold: 700;
@@ -218,7 +222,7 @@ html {
     border: 2px solid hsl( var(--clr-accent) );
     border-radius: 10px;
     padding-inline: 1rem;
-    /* padding-block: 1rem; */
+    padding-block: 0.25rem;
     border: 1px solid;
     box-shadow: inset 0 0 20px hsl( var(--clr-accent) / 0);
     outline: 1px solid;
@@ -419,7 +423,7 @@ p {
 .header {
     display: flex;
     /* padding: 1.875rem 1.5em; */
-    padding: 1.25rem 1.5em 0 1.5rem;
+    padding-block-start: 1.25rem;
     justify-content: space-between;
     align-items: center;
     align-self: stretch;
@@ -522,7 +526,7 @@ p {
     margin-block-start: 100px;
 }
 .project-card {
-    background: hsl( var(--clr-light) /  .05);
+    background: hsl( var(--clr-light) /  .1);
     color: hsl( var(--clr-light) );
     display: grid;
     margin-block: 2em;
@@ -650,8 +654,8 @@ p {
     .project-grid {
         display: grid;
         justify-content: center;
-        grid-template-columns: 423.5px 423.5px;
-        gap: 60px;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 40px;
     }
 }
 
