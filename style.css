@@ -485,8 +485,12 @@ p {
     align-items: stretch;
 }
 
-.section > *:where(:not(:first-child)) {
+section > *:where(:not(:first-child)) {
         margin-top: 1em;
+}
+
+.h2 {
+    margin-inline-start: 0.5em;
 }
 
 .button {
@@ -496,6 +500,7 @@ p {
 .project-section {
     background-image: url(./images/doodles.png);
     margin: 0;
+    padding-block-start: 0.5em;
     height: 100vh;
     margin-block-start: 100px;
 }
