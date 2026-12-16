@@ -517,7 +517,8 @@ section > *:where(:not(:first-child)) {
 .card {
     margin: 1rem;
     padding: 1rem;
-    border: 2px solid red;
+    border: 2px solid #0c7e87;
+    background-color: #222831;
 }
 
 .project-card > *:where(:not(:first-child)) {
