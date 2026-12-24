@@ -1,8 +1,9 @@
-console.log('sanity check')
 const contactEl = document.getElementById('contact');
-const navListEl = document.querySelector('.nav-list')
+const navListEl = document.querySelector('.nav-list');
 
-console.log(contactEl)
+window.onload = function() {
+  console.log('onload!')
+}
 
 contactEl.addEventListener('submit', e => {
   e.preventDefault();

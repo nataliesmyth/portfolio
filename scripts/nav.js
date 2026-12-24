@@ -21,9 +21,9 @@ window.addEventListener("scroll", () => {
 // mobile navigation
 const nav = document.querySelector('.primary-navigation');
 const navToggle = document.querySelector('.mobile-nav-toggle');
-const closeNavBtn = document.querySelector('.close-nav-btn');
+// const closeNavBtn = document.querySelector('.close-nav-btn');
 let navLink = document.querySelectorAll('.nav-link');
-console.log(navLink)
+// console.log(navLink)
 
 navToggle.addEventListener('click', () => { 
 
@@ -36,10 +36,11 @@ navToggle.addEventListener('click', () => {
         nav.setAttribute('data-visible', false)
         navToggle.setAttribute('aria-expanded', false);
     }
-    console.log(navToggle.getAttribute('aria-expanded'))
+    // console.log(navToggle.getAttribute('aria-expanded'))
 });
 
-for (let i = 0; i <= navLink.length; i++) {
+for (let i = 0; i < navLink.length; i++) {
+    console.log(navLink[i])
     navLink[i].addEventListener('click', () => {
         nav.setAttribute('data-visible', false);
         navToggle.setAttribute('aria-expanded', false);
