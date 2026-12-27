@@ -4,27 +4,27 @@ const projects = [
       description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
       image: "./images/icon-github.png",
       tech: "TECH TECH TECH TECH" },
-      { title: "Project 2", 
+    { title: "Project 2", 
+      description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
+      image: "./images/icon-github.png", 
+      tech: "TECH TECH TECH TECH"},
+    { title: "Project 3", 
         description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
-        image: "./images/icon-github.png", 
-        tech: "TECH TECH TECH TECH"},
-        { title: "Project 3", 
-          description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
-          image: "./images/icon-github.png",
-          tech: "TECH TECH TECH TECH" },
-          { title: "Project 4", 
-            description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
-            image: "./images/icon-github.png",
-            tech: "TECH TECH TECH TECH" },
-            { title: "Project 5", 
-              description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
-              image: "./images/icon-github.png",
-              image: "./images/icon-github.png",
-              tech: "TECH TECH TECH TECH"},  
-              { title: "Project 6", 
-                description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
-                image: "./images/icon-github.png",
-                tech: "TECH TECH TECH TECH" },
+        image: "./images/icon-github.png",
+        tech: "TECH TECH TECH TECH" },
+    { title: "Project 4", 
+      description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
+      image: "./images/icon-github.png",
+      tech: "TECH TECH TECH TECH" },
+      { title: "Project 5", 
+        description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
+        image: "./images/icon-github.png",
+        image: "./images/icon-github.png",
+        tech: "TECH TECH TECH TECH"},  
+      { title: "Project 6", 
+        description: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa dicta recusandae, voluptatum maxime tenetur nostrum officiis natus dolorum, nihil, aut ea distinctio mollitia voluptas. Repudiandae excepturi eos eum earum labore!", 
+        image: "./images/icon-github.png",
+        tech: "TECH TECH TECH TECH" },
 ];
 
 function createCard(project) {
@@ -50,7 +50,6 @@ function createCard(project) {
     tech.className = 'tech'
     tech.innerText = project.tech;
 
-    // for (let i = 0; i < techArr.length -1; i++)
     card.appendChild(titleBox);
     titleBox.appendChild(title);
     titleBox.appendChild(img);

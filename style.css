@@ -1,17 +1,9 @@
-@font-face {
-    font-family: SourceSans;
-    src: url(./assets/fonts/SourceSansPro-Regular.otf);
-}
-
 :root {
     --clr-dark: 210 6% 13%;
     --clr-dark-tint: 210 6% 20%;
     --clr-accent: 183 100% 35%;
     --clr-gray: 0 0% 85%;
-    /* --clr-gray: 120 2% 81%; */
-    /* --clr-gray: 93 11% 84%; */
     --clr-light: 0 0% 99%;
-    /* --clr-light: 120 4% 91%; */
     --clr-white: 0 0% 100%;
 
     --clr-test: 0 100% 50%;
@@ -32,11 +24,11 @@
     /* --ff-title: "Poppins", sans-serif; */
     /* --ff-accent: "Oswald", sans-serif; */
 
-    --ff-title: "Quicksand", sans-serif;
-    --ff-accent: "Inter", sans-serif;
+    /* --ff-title: "Quicksand", sans-serif; */
+    /* --ff-accent: "Inter", sans-serif; */
 
-    /* --ff-title: "Open Sans", sans-serif; */
-    /* --ff-accent: "Google Sans Flex", sans-serif; */
+    --ff-title: "Open Sans", sans-serif;
+    --ff-accent: "Google Sans Flex", sans-serif;
 
     --fw-reg: 400;
     --fw-bold: 700;
@@ -241,10 +233,8 @@ html {
     border-radius: 10px;
     padding-inline: 1rem;
     padding-block: 0.25rem;
-    border: 1px solid;
     box-shadow: inset 0 0 20px hsl( var(--clr-accent) / 0);
     outline: 1px solid;
-    outline-color: rgba(255, 255, 255, .5);
     outline-offset: 0px;
     text-shadow: none;
     transition: all 1250ms cubic-bezier(0.19, 1, 0.22, 1);
@@ -267,7 +257,6 @@ body {
 }
 
 h1, h2 {
-    /* font-weight: 700; */
     line-height: 1.1;
 }
 
@@ -316,7 +305,6 @@ p {
 
 @supports (backdrop-filter: blur(1.5rem)) {
     .primary-navigation {
-        /* background: hsl( var(--clr-white) / .05); */
         backdrop-filter: blur(1.5rem);
     } 
 }
@@ -423,7 +411,6 @@ p {
 
     .primary-navigation[data-visible='true'] {
         transform: translateX(0);
-        /* transition-delay: 1s; */
     }
 
     .primary-navigation.underline-indicators > .active,
@@ -539,21 +526,6 @@ p {
         border: 0;
     }
 
-    /* .mobile-nav-toggle {
-        display: block;
-        position: absolute;
-        z-index: 2000;
-        right: 2rem;
-        top: 2rem;
-        background: transparent;
-        background-image: url(./assets/bars.svg);
-        background-repeat: no-repeat;
-        background-position: center;
-        width: 1.75rem;
-        aspect-ratio: 1;
-        border: 0;
-    } */
-
     .mobile-nav-toggle:hover {
         cursor: pointer;
     }
@@ -580,10 +552,8 @@ p {
     }
 
     .section {
-        /* margin-block: 10em; */
         margin-inline: 10em;
         min-height: 80vh;
-        /* height: 100vh; */
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -619,10 +589,6 @@ p {
 }
 
 .nav {
-    /* display: flex; */
-    /* justify-content: space-between; */
-    /* align-items: flex-start; */
-    /* width: 100%; */
     margin-block-start: 1em;  
 }
 
@@ -678,7 +644,8 @@ section > *:where(:not(:first-child)) {
 }
 
 .h2 {
-    margin-inline: 0.5em;
+    font-size: var(--fs-800);
+    margin: 0.5em;
 }
 
 .button {
@@ -697,15 +664,14 @@ section > *:where(:not(:first-child)) {
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    /* flex-direction: column; */
     gap: 1rem;
 }
 
 .card {
     margin: 1rem;
     padding: 1rem;
-    background-color: rgba(34, 40, 49, 0.7);
-    border: 2px solid #0c7e87;
+    background-color: rgba(34, 40, 49, 0.8);
+    border: 3px solid #0c7e87;
     border-radius: 10px;
     box-shadow: 2px black;
     
@@ -716,17 +682,15 @@ section > *:where(:not(:first-child)) {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    /* border: 5px solid teal; */
 }
 
 .card-github {
-    /* border: 2px solid red; */
     height: 50%
 }
 
 .tech {
     color: hsl( var(--clr-accent) );
-    /* font-weight: bold; */
+    font-weight: bold;
     letter-spacing: 1px;
 }
 
@@ -742,7 +706,6 @@ section > *:where(:not(:first-child)) {
             box-shadow: inset 0 0 20px hsl( var(--clr-accent) / .5 ), 0 0 20px hsl( var(--clr-accent) / .3 );
             outline-color: hsl( var(--clr-accent) / .1);
             outline-offset: 5px;
-            /* text-shadow: 1px 1px 2px hsl( var(--clr-accent) / 0 );  */
         }
 
     
@@ -775,3 +738,4 @@ section > *:where(:not(:first-child)) {
     display: block;
     }
 }
+\
