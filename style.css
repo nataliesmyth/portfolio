@@ -300,7 +300,7 @@ p {
 
 .primary-navigation > * {
     padding: .5rem;
-    font-weight: 700;
+    font-weight: 400;
 }
 
 @supports (backdrop-filter: blur(1.5rem)) {
@@ -645,6 +645,14 @@ p {
 
 section > *:where(:not(:first-child)) {
         margin-top: 1em;
+}
+
+.col > p {
+    margin-inline-start: 6em;
+}
+
+.col > p:last-child {
+    margin-block-end: 3em;
 }
 
 .h2 {
