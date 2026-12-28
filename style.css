@@ -10,8 +10,8 @@
 
     /* font-sizes */
     --fs-large-title: clamp(40px, 8vw, 80px);
-    --fs-900: clamp(32px, 4vw, 64px);
-    /* --fs-900: clamp(3.6rem, 5vw, 5.4rem); */
+    /* --fs-900: clamp(32px, 4vw, 64px); */
+    --fs-900: clamp(3.6rem, 5vw, 5.4rem);
     --fs-800: clamp(2.7rem, 3.75vw, 4.2rem);
     --fs-700: clamp(2rem, 2.5vw, 2.8rem);
     --fs-600: 1.5rem;
@@ -564,7 +564,11 @@ p {
 .hero-text {
     text-align: left;
     max-width: 70ch;
-    margin: 2em;
+    margin-block: 2em;
+}
+
+.hero-btn {
+    color: hsl( var(--clr-accent) );
 }
 
 .hero-text > *:where(:not(:first-child)) {
@@ -738,4 +742,8 @@ section > *:where(:not(:first-child)) {
     display: block;
     }
 }
-\
+
+.footer {
+    display: flex;
+    justify-content: center;
+}
