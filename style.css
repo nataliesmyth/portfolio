@@ -278,6 +278,8 @@ p {
 .logo {
     text-decoration: none;
     font-weight: 700;
+    font-size: --fs-400;
+    margin-inline-start: 1em;
 }
 
 .primary-header {
