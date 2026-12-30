@@ -12,3 +12,6 @@ contactEl.addEventListener('submit', e => {
   console.log(errorEl)
   errorEl.classList.remove('hidden');
 });
+
+// footer: update year automatically
+document.getElementById("copyright-year").innerHTML = `${new Date().getFullYear()}`;
