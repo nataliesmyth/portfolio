@@ -754,6 +754,12 @@ section > *:where(:not(:first-child)) {
     }
 }
 
+.contact-card {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
 .footer {
     display: flex;
     justify-content: center;
