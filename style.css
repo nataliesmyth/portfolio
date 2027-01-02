@@ -33,6 +33,9 @@
 
     --fw-reg: 400;
     --fw-bold: 700;
+
+    --line-length-short: 50ch;
+    --line-length-long: 65ch;
 }
 
 /* Box sizing rules */
@@ -156,6 +159,14 @@ html {
     text-transform: uppercase;
 }
 
+.line-length-long {
+    max-width: var(--line-length-long);
+}
+
+.line-length-short {
+    max-width: var(--line-length-short);
+}
+
 /* accessibility */
 
 .sr-only {
@@ -270,7 +281,7 @@ a {
 }
 
 p {
-    max-width: 50ch;
+    max-width: 65ch;
     margin-block-end: 1rem;
 }
 

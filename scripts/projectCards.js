@@ -39,6 +39,7 @@ function createCard(project) {
     
     const description = document.createElement('p');
     description.innerText = project.description;
+    description.className = "line-length-short";
     
     const img = document.createElement('img');
     img.src = project.image;
